@@ -1,0 +1,9 @@
+<svg id="dfu-time" xmlns="http://www.w3.org/2000/svg" version="1" width="38.5" height="38.5" viewBox="0 0 38.5 38.5">
+  <circle fill="none" stroke="#FFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" cx="19.3" cy="19.3" r="18.5"/>
+  <path fill="none" stroke="#FFF" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10" d="M19.4 11.3c4.4 0 8 3.6 8 8s-3.6 8-8 8-8-3.6-8-8M11.4 17.6l-2.2 2.2M11.4 17.6l2.1 2.2"/>
+  <path fill="none" stroke="#FFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M19.4 14.7v4.9L17 21.9"/>
+  <circle fill="#FFF" cx="19.4" cy="24" r=".8"/>
+  <ellipse transform="rotate(-45 22.79 22.568)" fill="#FFF" cx="22.8" cy="22.6" rx=".8" ry=".8"/>
+  <circle fill="#FFF" cx="24.2" cy="19.1" r=".8"/>
+  <ellipse transform="rotate(-45 22.79 15.715)" fill="#FFF" cx="22.8" cy="15.7" rx=".8" ry=".8"/>
+</svg>

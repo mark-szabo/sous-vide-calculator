@@ -1,0 +1,278 @@
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+#app,
+.web-screen,
+.library-view {
+  position: absolute;
+  inset: 0;
+}
+
+.web-screen {
+  transform: translateX(0);
+  transition: transform 200ms ease;
+}
+
+.web-scroll {
+  position: absolute;
+  inset: 58px 0 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+
+.browser-reset {
+  background-color: transparent;
+  border-style: none;
+  color: inherit;
+  text-align: inherit;
+  cursor: pointer;
+  font-family: inherit;
+  line-height: inherit;
+  min-height: 0;
+  max-height: none;
+  padding: 0;
+}
+
+.browser-reset:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.header-autohide {
+  top: 0;
+}
+
+.header-autohide .hamburger {
+  display: flex;
+  align-items: flex-start;
+  margin: 0;
+  padding: 16px;
+  width: 50px;
+  height: 50px;
+}
+
+.header-container .header-search {
+  height: 100%;
+  margin: 0;
+  padding: 10px 0;
+}
+
+.advertisement {
+  display: block;
+  text-align: left;
+  height: 50vh;
+}
+
+.advertisement-image,
+.advertisement-title,
+.advertisement-description,
+.library-card .card-title-container {
+  display: block;
+}
+
+.advertisement-title {
+  line-height: 1.05;
+}
+
+.advertisement-description {
+  line-height: 1.25;
+}
+
+.library-card {
+  display: block;
+  width: calc(100% - 10px);
+  height: auto;
+  background-color: #fff;
+}
+
+.library-card .item-image {
+  display: block;
+}
+
+.overlay-card .collection-label,
+.two-col .collection-label {
+  display: none;
+}
+
+.side-card .library-card {
+  width: calc(100% - 20px);
+  height: 160px;
+  margin: 10px;
+}
+
+.home-collections {
+  padding-bottom: 20px;
+}
+
+.collection-content {
+  padding-bottom: 75px;
+}
+
+.web-side-menu {
+  width: 250px;
+  position: absolute;
+  inset: 0 auto 0 0;
+  padding-top: 20px;
+}
+
+.menu-open .web-screen {
+  transform: translateX(250px);
+  box-shadow: -2px 0 8px #0003;
+}
+
+.web-menu-scrim {
+  position: absolute;
+  inset: 58px 0 0;
+  width: 100%;
+  height: auto;
+  z-index: 20;
+}
+
+.library-view > .navigation-button {
+  z-index: 4;
+  color: #43413f;
+  background: #fff;
+}
+
+.search-slides.web-scroll {
+  inset-block-start: 88px;
+}
+
+.search .search-header {
+  top: 0;
+}
+
+.search-header .search-input-wrapper {
+  flex: 1;
+}
+
+.search-header .clear-search {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  z-index: 2;
+}
+
+.search-header .cancel-search {
+  width: auto;
+  height: auto;
+  margin: 0;
+}
+
+.search-header .clear-search-icon {
+  inset: 0;
+}
+
+#search-input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+.search-list .list-item .search-listing {
+  width: calc(100% - 10px);
+  min-height: 48px;
+  height: auto;
+}
+
+.search-listing-text > span {
+  display: block;
+}
+
+.settings .settings-header-background {
+  display: flex;
+  align-items: center;
+}
+
+.settings .settings-container-header {
+  width: auto;
+  margin: 0 20px 0 50px;
+  line-height: 1.2;
+}
+
+.settings .settings-container {
+  max-width: 500px;
+  margin: 20px auto 0;
+  padding: 0 10px;
+}
+
+.settings .settings-item-container {
+  width: 100%;
+  transform: none;
+}
+
+.library-view .settings-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 55px;
+  height: auto;
+  margin: 0;
+  padding: 12px 15px 12px 20px;
+}
+
+.settings-item .settings-item-text {
+  padding: 0;
+}
+
+.settings-unit-value {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #656360;
+  font-size: 14px;
+}
+
+.settings-unit-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 44px;
+  height: auto;
+  margin: 0;
+  padding: 10px 12px;
+}
+
+.settings-unit-option + .settings-unit-option {
+  border-top: 1px solid #edecea;
+}
+
+.settings-unit-option svg {
+  width: 17px;
+  height: 17px;
+  color: #43413f;
+}
+
+.settings-unit-dialog {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  width: min(320px, 85vw);
+  border-radius: 6px;
+}
+
+.settings-unit-dialog::backdrop {
+  background: #0007;
+}
+
+.settings-unit-dialog .alert-content {
+  background: white;
+  padding: 16px;
+}
+
+.settings-unit-dialog .alert-header {
+  display: grid;
+  place-items: center;
+  height: 112px;
+  padding: 0;
+  margin: 0;
+}
+

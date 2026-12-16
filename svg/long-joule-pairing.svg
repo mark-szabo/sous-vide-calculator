@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 21.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.0" id="long-joule" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="102.2px" height="268.3px" viewBox="0 0 102.2 268.3" enable-background="new 0 0 102.2 268.3" xml:space="preserve">
+<style type="text/css">
+	.pairing-led {
+		animation: pairing-led-blink 1500ms 1500ms linear infinite;
+	}
+
+	@keyframes pairing-led-blink {
+		0% {fill: #ffffff};
+		50% {fill: #b8b6b4};
+		100% {fill: #fffff};
+	}
+
+</style>
+
+<g>
+	<g>
+		<path fill="#FCFCFC" d="M101.4,254.7c0,7.5-22.5,13.6-50.3,13.6s-50.3-6.1-50.3-13.6V45h100.7v47.7"/>
+		<path opacity="0.5" fill="#EDECEA" d="M101.4,254.7V45H67.8c0,50.2-54.7,209.6-67,209.6c0,0,9.8,13.6,50.3,13.6
+			C78.9,268.3,101.4,262.2,101.4,254.7"/>
+		<path fill="#B8B6B4" d="M101.4,43.1c0,7.5-22.5,13.6-50.3,13.6S0.8,50.7,0.8,43.1V24.9c0-4.2-0.1-9.1,2.7-12.5
+			c2.5-3.1,6.2-4.9,9.8-6.2c3.8-1.4,7.8-2.4,11.8-3.1c8.6-1.6,17.3-2.1,26-2.2c4.9,0,9.8,0.2,14.6,0.7c8.3,0.8,16.8,2,24.6,5.2
+			c3.5,1.5,7.2,3.5,9.3,6.8c2,3.3,1.9,7.6,1.9,11.4L101.4,43.1"/>
+		<path fill="#C6C5C3" d="M51.1,56.8c27.8,0,50.3-6.1,50.3-13.6"/>
+		<path fill="#B2B0AF" d="M101.4,19.3v23.8c0,7.5-22.5,13.6-50.3,13.6c-27.8,0-50.3-6.1-50.3-13.6V19.3C0.8,26.8,23.3,33,51.1,33
+			C78.9,33,101.4,26.8,101.4,19.3z"/>
+		<path fill="#ABABAB" d="M66.4,56.1c20.3-1.8,35-6.9,35-13V19.3c0,5.1-10.1,9.5-25.2,11.8C76.3,40.1,66.4,56.1,66.4,56.1z"/>
+
+			<path fill="none" stroke="#414141" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="
+			M101.4,43.1c0,7.5-22.5,13.6-50.3,13.6S0.8,50.7,0.8,43.1V24.9c0-4.2-0.1-9.1,2.7-12.5c2.5-3.1,6.2-4.9,9.8-6.2
+			c3.8-1.4,7.8-2.4,11.8-3.1c8.6-1.6,17.3-2.1,26-2.2c4.9,0,9.8,0.2,14.6,0.7c8.3,0.8,16.8,2,24.6,5.2c3.5,1.5,7.2,3.5,9.3,6.8
+			c2,3.3,1.9,7.6,1.9,11.4L101.4,43.1"/>
+		<path fill="#ABABAB" d="M37.4,13c3,0.9,8,1.5,13.6,1.5c5.6,0,10.6-0.6,13.6-1.5l0,0c1.9,0.6,3,1.3,3,2.1c0,2-7.5,3.6-16.7,3.6
+			S34.4,17.1,34.4,15C34.4,14.3,35.5,13.6,37.4,13"/>
+
+			<ellipse fill="none" stroke="#414141" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" cx="51.1" cy="14.2" rx="16.4" ry="4.4"/>
+
+			<line fill="#B8B6B4" stroke="#414141" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="101.4" y1="42.6" x2="101.4" y2="257.5"/>
+
+			<line fill="#B8B6B4" stroke="#414141" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" x1="0.8" y1="42.6" x2="0.8" y2="257.5"/>
+	</g>
+
+		<circle class="pairing-led" fill="none" stroke="#414141" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" cx="51.1" cy="40.7" r="4.8"/>
+</g>
+</svg>

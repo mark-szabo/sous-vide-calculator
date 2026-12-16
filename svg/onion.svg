@@ -1,0 +1,8 @@
+<svg id="onion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32.75">
+  <g>
+    <path d="M15.12,29.52a6,6,0,0,1-1.72.8A5.62,5.62,0,0,0,14.16,29l1.34,0h1l1.34,0a5.62,5.62,0,0,0,.76,1.37,6,6,0,0,1-1.72-.8c0,0.36-.51,1.85-0.9,1.85S15.12,29.52,15.12,29.52Z" style="fill: none;stroke: currentColor;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.5px"/>
+    <path d="M29.76,18.28C29.76,24,23.6,28.71,16,28.71S2.24,24,2.24,18.28c0-4,3-7.46,7.32-9.2a8.28,8.28,0,0,0,5.29-7q0-.34,0-0.7h2.24q0,0.36,0,.7a8.28,8.28,0,0,0,5.28,7C26.79,10.83,29.76,14.29,29.76,18.28Z" style="fill: none;stroke: currentColor;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.5px"/>
+    <path d="M16,14.75a1.74,1.74,0,0,0,1.11,1.47,2.19,2.19,0,0,1,1.53,1.93,2.22,2.22,0,0,1-1.61,2,3,3,0,0,1-2.08,0,2.22,2.22,0,0,1-1.61-2,2.19,2.19,0,0,1,1.53-1.93A1.74,1.74,0,0,0,16,14.75" style="fill: none;stroke: currentColor;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.5px"/>
+    <path d="M16,7.68a5.33,5.33,0,0,0,3.4,4.5c2.8,1.12,4.71,3.35,4.71,5.92,0,2.39-1.65,4.49-4.14,5.68a9.34,9.34,0,0,1-8,0C9.51,22.6,7.85,20.5,7.85,18.11c0-2.57,1.91-4.8,4.71-5.92A5.33,5.33,0,0,0,16,7.68H16Z" style="fill: none;stroke: currentColor;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.5px"/>
+  </g>
+</svg>

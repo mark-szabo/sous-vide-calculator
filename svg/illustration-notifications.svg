@@ -1,0 +1,24 @@
+<svg id="illustration-notifications" xmlns="http://www.w3.org/2000/svg" width="100.31" height="180.96" viewBox="0 0 100.31 180.96">
+  <title>illustration-notifications</title>
+  <g>
+    <g>
+      <path d="M5.87,38A5.88,5.88,0,0,1,0,32.14V6A5.71,5.71,0,0,1,5.87,0H93.2a5.88,5.88,0,0,1,5.86,5.86V32.14A5.86,5.86,0,0,1,93.2,38H56l-5,5-5-5Z" transform="translate(0.62 0.62)" style="fill: #ff674d"/>
+      <path d="M5.87,38A5.88,5.88,0,0,1,0,32.14V6A5.71,5.71,0,0,1,5.87,0H93.2a5.88,5.88,0,0,1,5.86,5.86V32.14A5.86,5.86,0,0,1,93.2,38H56l-5,5-5-5Z" transform="translate(0.62 0.62)" style="fill: none;stroke: #414141;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.246227502822876px"/>
+      <path d="M86.4,20.79H84.51L83.75,9.07h3.4Zm-1.13,1.7a1.7,1.7,0,1,1-1.7,1.7A1.69,1.69,0,0,1,85.26,22.49ZM71.09,30.43l2.84-6L69,14.37h3l3.21,7.18,3-7.18H81.1L73.73,30.43H71.09Zm-12.85,0,2.84-6-4.91-10h3l3.21,7.18,3-7.18h2.84L61.07,30.43Zm-12.85,0,2.84-6-4.91-10h3l3.21,7.18,3-7.18H55.4L48,30.43ZM39.52,18.71c0-1.32-.95-2.46-2.84-2.46a2.87,2.87,0,0,0-2.84,2.46Zm2.65,3.78a5,5,0,0,1-5.1,3.59,5.87,5.87,0,0,1-5.86-6.24,5.78,5.78,0,0,1,5.67-6c3.59,0,5.67,2.27,5.67,6v.95H34.22a3.15,3.15,0,0,0,3.21,3,2.73,2.73,0,0,0,2.84-2.08ZM25.53,25.71V18.52H17.59v7.18H14.75V9.07h2.84v6.81h7.94V9.07h2.84V25.71Z" transform="translate(0.62 0.62)" style="fill: #fff"/>
+    </g>
+    <g>
+      <path d="M76.47,179.71H22.59a6.29,6.29,0,0,1-6.24-6.24V59.11a6.29,6.29,0,0,1,6.24-6.24H76.47a6.29,6.29,0,0,1,6.24,6.24V173.29a6.11,6.11,0,0,1-6.24,6.43Z" transform="translate(0.62 0.62)" style="fill: #edecea"/>
+      <path d="M76.47,179.71H22.59a6.29,6.29,0,0,1-6.24-6.24V59.11a6.29,6.29,0,0,1,6.24-6.24H76.47a6.29,6.29,0,0,1,6.24,6.24V173.29A6.11,6.11,0,0,1,76.47,179.71Z" transform="translate(0.62 0.62)" style="fill: none;stroke: #414141;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.246227502822876px"/>
+      <path d="M82.89,156.46H16.36V59.11a6.29,6.29,0,0,1,6.24-6.24H76.47a6.29,6.29,0,0,1,6.24,6.24v97.35Z" transform="translate(0.62 0.62)" style="fill: #b8b6b4"/>
+      <path d="M82.89,156.46H16.36L65.69,53.06h11a6.29,6.29,0,0,1,6.24,6.24Z" transform="translate(0.62 0.62)" style="fill: #b1b0af"/>
+      <path d="M82.89,156.46H16.36V59.11a6.29,6.29,0,0,1,6.24-6.24H76.47a6.29,6.29,0,0,1,6.24,6.24v97.35Z" transform="translate(0.62 0.62)" style="fill: none;stroke: #414141;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.246227502822876px"/>
+      <circle cx="50.25" cy="168.43" r="5.67" style="fill: none;stroke: #414141;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.246227502822876px"/>
+      <rect x="43.44" y="62.19" width="13.61" height="3.97" rx="0.76" ry="0.76" style="fill: none;stroke: #43413f;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.246227502822876px"/>
+      <circle cx="50.4" cy="107.1" r="15.76" style="fill: #414141;stroke: #414141;stroke-linecap: round;stroke-linejoin: round;stroke-width: 1.5px"/>
+      <g>
+        <line x1="50.4" y1="99.93" x2="50.4" y2="107.73" style="fill: none;stroke: #fff;stroke-linecap: round;stroke-linejoin: round;stroke-width: 3px"/>
+        <circle cx="50.4" cy="112.96" r="1.84" style="fill: #fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

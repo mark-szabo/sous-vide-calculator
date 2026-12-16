@@ -1,0 +1,267 @@
+.joule-guide-overview,
+.joule-guide-step {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.joule-guide-overview button,
+.joule-guide-step button {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  line-height: normal;
+  margin-bottom: 0;
+  max-height: none;
+  min-height: 0;
+}
+
+.joule-guide-overview .guide-hero {
+  position: absolute;
+  height: 100%;
+}
+
+.joule-guide-overview .guide-content,
+.joule-guide-step .steps-scroller {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+
+.joule-guide-cover {
+  position: relative;
+  height: calc(100dvh - 210px);
+}
+
+.joule-guide-overview .guide-steps-container {
+  transform: none;
+  padding-bottom: 90px;
+}
+
+.joule-guide-overview .scroll-gradient {
+  position: absolute;
+  max-width: 100%;
+}
+
+.joule-guide-overview .steps-shortcut {
+  display: grid;
+  place-items: center;
+  top: var(--control-top);
+  right: var(--control-right);
+  width: var(--control-size);
+  height: var(--control-size);
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #fff;
+  z-index: 5;
+}
+
+.joule-guide-step-row {
+  position: relative;
+}
+
+.joule-guide-step-row .joule-guide-step-button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  padding: 0;
+}
+
+.joule-guide-step-row .step-thumbnail {
+  display: block;
+  object-fit: cover;
+}
+
+.joule-guide-overview .navigation-button {
+  padding: 0;
+}
+
+.joule-guide-overview .icon-button {
+  width: auto;
+  line-height: 30px;
+}
+
+.joule-guide-poster,
+.joule-guide-overview .background-video-player,
+.joule-guide-step .background-video-player {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: none;
+}
+
+.joule-guide-overview .joule-guide-poster,
+.joule-guide-overview .background-video-player {
+  object-position: center top;
+}
+
+.joule-guide-overview .joule-guide-play,
+.joule-guide-step .joule-guide-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 70px;
+  margin: 0;
+  background: transparent;
+  filter: drop-shadow(0 1px 5px #43413f);
+  z-index: 4;
+}
+
+.joule-guide-overview .joule-guide-play[hidden],
+.joule-guide-step .joule-guide-play[hidden] {
+  display: none;
+}
+
+.joule-guide-overview.hide-controls .joule-guide-play {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.joule-guide-overview .step-learn-more,
+.joule-guide-step .step-learn-more {
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.joule-guide-overview .joule-guide-play .background-video-play-button,
+.joule-guide-step .joule-guide-play .background-video-play-button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+}
+
+.joule-guide-overview .joule-guide-play .play-button,
+.joule-guide-step .joule-guide-play .play-button {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  right: auto;
+  margin: 0;
+  transform: translateX(-50%);
+}
+
+.joule-guide-overview .joule-guide-play .play-button-label,
+.joule-guide-step .joule-guide-play .play-button-label {
+  top: 35px;
+  right: 0;
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.joule-guide-step .steps-carousel,
+.joule-guide-step .steps-slide {
+  position: absolute;
+  inset: 0;
+}
+
+.joule-guide-step {
+  --step-footer-height: calc(var(--control-size) + var(--control-gap) + var(--control-bottom));
+  --step-panel-top: min(75dvh, calc(100dvh - var(--step-footer-height) - 85px));
+}
+
+.joule-guide-step .steps-scroller {
+  bottom: var(--step-footer-height);
+  height: auto;
+  overscroll-behavior: none;
+  touch-action: pan-y;
+}
+
+.joule-guide-step .video-controls {
+  position: absolute;
+  top: 37.5%;
+  width: 100%;
+}
+
+.joule-guide-step .steps-container {
+  top: auto;
+  bottom: auto;
+  margin-top: var(--step-panel-top);
+  min-height: calc(100dvh - var(--step-footer-height) - var(--step-panel-top));
+  padding-bottom: 0;
+  border-radius: 6px 6px 0 0;
+}
+
+.joule-guide-step .steps-container.ingredients-container {
+  margin-top: 0;
+  min-height: 100%;
+}
+
+.joule-guide-step .steps-container .step-content {
+  width: calc(100% - var(--control-left) - var(--control-right) - var(--control-size) * 2);
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 28px 0 12px;
+  min-height: 0;
+  transform: none;
+}
+
+.joule-guide-step .spanner {
+  top: 48px;
+  bottom: auto;
+  display: grid;
+  place-items: center;
+  width: var(--control-size);
+  height: var(--control-size);
+  padding: 0;
+  background: transparent;
+}
+
+.joule-guide-step .spanner.left {
+  left: var(--control-left);
+}
+
+.joule-guide-step .spanner.right {
+  right: var(--control-right);
+}
+
+.joule-guide-step .spanner svg {
+  display: block;
+}
+
+.joule-step-footer {
+  position: absolute;
+  inset: auto 0 0;
+  height: var(--step-footer-height);
+  background: #fff;
+  border-top: 1px solid #edecea;
+}
+
+.joule-step-footer .step-carousel-count {
+  display: flex;
+  align-items: center;
+  right: var(--control-right);
+  bottom: var(--control-bottom);
+  height: var(--control-size);
+}
+
+.joule-guide-step .steps-close-button {
+  display: grid;
+  place-items: center;
+  top: auto;
+  right: 50%;
+  bottom: var(--control-bottom);
+  width: var(--control-size);
+  height: var(--control-size);
+  margin-right: calc(var(--control-size) * -0.5);
+  padding: 0;
+  background: transparent;
+  z-index: 3;
+}
+
+.joule-guide-step .steps-close-button svg {
+  width: 18px;
+  height: 18px;
+}

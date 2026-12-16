@@ -1,0 +1,201 @@
+.apk-cooking-view {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.apk-cooking-view button {
+  border-style: solid;
+  cursor: pointer;
+  margin-bottom: 0;
+  max-height: none;
+}
+
+.apk-cooking-view button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.apk-cooking-view .navigation-button {
+  padding: 0;
+  border: 0;
+}
+
+.apk-cooking-view .navigation-button:not(.navigation-button-white) {
+  background-color: transparent;
+}
+
+.apk-cooking-view .navigation-button svg {
+  display: block;
+}
+
+.apk-cooking-view .icon-button {
+  width: max-content;
+  line-height: normal;
+}
+
+.apk-cooking-view .icon-button,
+.apk-cooking-view .background-video-control-button,
+.apk-cooking-view .guide-doneness-option,
+.apk-cooking-view .starting-temperature-option,
+.apk-cooking-view .time-option {
+  border: 0;
+}
+
+.apk-cooking-view .visual-doneness-slides {
+  position: absolute;
+  inset: 0;
+  touch-action: pan-y;
+}
+
+.apk-cooking-view .program-helper-text,
+.apk-cooking-view .final-cook-time-container,
+.apk-cooking-view .guide-doneness-temp-container {
+  position: absolute;
+}
+
+.apk-cooking-view .program-helper-text,
+.apk-cooking-view .program-helper-gradient,
+.apk-cooking-view .guide-doneness-gradient {
+  pointer-events: none;
+}
+
+.apk-cooking-view .program-carousel-item {
+  padding: 0;
+  vertical-align: top;
+  background-color: transparent;
+}
+
+.apk-cooking-view .program-carousel-item.selected {
+  background-color: white;
+}
+
+.apk-cooking-view .default-program {
+  top: calc(100% + 6px);
+  left: 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  width: max-content;
+  transform: translateX(-50%);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.apk-cooking-view .default-program svg {
+  flex: none;
+  width: 12px;
+  height: 12px;
+}
+
+.apk-cooking-view .swiper-slide-active .program-helper-text {
+  top: calc(var(--control-bar-height) + 10px);
+  transform: none;
+}
+
+.apk-cooking-view .program-helper-gradient {
+  min-height: calc(var(--control-bar-height) + 80px);
+}
+
+.apk-cooking-view .background-video-player {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+
+.apk-cooking-view .background-video-control-button {
+  height: 70px;
+  background: transparent;
+  padding: 0;
+  line-height: normal;
+}
+
+.apk-cooking-view .background-video-play-button {
+  display: block;
+}
+
+.apk-cooking-view .background-video-play-button .play-button-icon {
+  display: block;
+  width: 12px;
+  height: 12px;
+}
+
+.apk-timer-scroll,
+.apk-doneness-scroll {
+  position: absolute;
+  inset: 0 0 170px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.apk-doneness-scroll {
+  bottom: 200px;
+}
+
+.apk-cooking-view .guide-timer-container,
+.apk-cooking-view .guide-doneness-container {
+  position: relative;
+  height: auto;
+  min-height: 100%;
+  padding-top: calc(var(--control-bar-height) + 10px);
+}
+
+.apk-cooking-view .starting-temperature-options,
+.apk-cooking-view .time-options,
+.apk-cooking-view .guide-doneness-options {
+  position: static;
+}
+
+.apk-cooking-view .starting-temperature-options {
+  margin-bottom: 15px;
+}
+
+.apk-cooking-view .guide-timer-header {
+  line-height: 26px;
+}
+
+.apk-cooking-view .starting-temperature-option,
+.apk-cooking-view .time-option,
+.apk-cooking-view .guide-doneness-option {
+  display: block;
+  height: auto;
+  text-align: left;
+  background: transparent;
+  line-height: normal;
+  animation: none;
+}
+
+.apk-cooking-view .starting-temperature-option,
+.apk-cooking-view .time-option {
+  min-height: 44px;
+  padding-left: 0;
+}
+
+.apk-cooking-view .guide-doneness-option {
+  width: 100%;
+  padding: 0;
+  margin-bottom: 15px;
+}
+
+.apk-cooking-view .guide-doneness-option-temp {
+  isolation: isolate;
+}
+
+.apk-cooking-view .guide-doneness-option-body,
+.apk-cooking-view .guide-doneness-option-title,
+.apk-cooking-view .guide-doneness-option-duration {
+  display: block;
+}
+
+.apk-cooking-view .time-option-time,
+.apk-cooking-view .final-cook-time,
+.apk-cooking-view .final-doneness-temp {
+  line-height: 40px;
+}
+
+.apk-timer-details {
+  color: #43413f;
+  font-size: 15px;
+  line-height: 21px;
+}

@@ -1,0 +1,17 @@
+<svg id="joule-ready-to-connect" width="88.9" height="88.9" version="1.2" baseProfile="tiny">
+  <circle cx="44.5" cy="44.5" r="43" fill="#11DC8F"/>
+  <path fill="#C6C4C3" d="M44.5 41c14.2 0 25.8-3.2 25.8-7"/>
+  <path fill="#FDFEFF" d="M70.3 35.6v43.3c-6 4.6-13.5 7.6-21.4 8.3-1.4.1-2.9.3-4.4.3-9.6 0-18.6-3.2-25.8-8.6V35.6h51.6z"/>
+  <path fill="#F4F4F4" d="M70.3 78.9V35.6H53.1c0 22.4-2 39.7-4.2 51.6 7.9-.7 15.2-3.7 21.4-8.3z"/>
+  <path fill="#B8B6B5" d="M70.3 34c0 3.9-11.6 7-25.8 7s-25.8-3.2-25.8-7v-9.3c0-2.2 0-4.6 1.4-6.5 1.3-1.6 3.2-2.4 5-3.2 2-.7 4-1.3 6-1.6 4.4-.9 8.9-1.1 13.3-1.1 2.4 0 5 .1 7.5.3 4.3.4 8.6 1 12.6 2.7 1.9.7 3.7 1.7 4.7 3.4s1 3.9 1 5.9V34"/>
+  <path fill="#B2B0AF" d="M70.3 21.8V34c0 3.9-11.6 7-25.8 7s-25.8-3.2-25.8-7V21.8c0 3.9 11.6 7 25.8 7 14.2-.1 25.8-3.1 25.8-7z"/>
+  <path fill="#ACACAC" d="M52.4 40.6c10.4-.9 17.9-3.6 17.9-6.6V21.8c0 2.6-5.2 4.9-12.9 6 0 4.6-5 12.8-5 12.8z"/>
+  <path fill="none" stroke="#424242" stroke-width="1.4344" stroke-miterlimit="10" d="M70.3 34c0 3.9-11.6 7-25.8 7s-25.8-3.2-25.8-7v-9.3c0-2.2 0-4.6 1.4-6.5 1.3-1.6 3.2-2.4 5-3.2 2-.7 4-1.3 6-1.6 4.4-.9 8.9-1.1 13.3-1.1 2.4 0 5 .1 7.5.3 4.3.4 8.6 1 12.6 2.7 1.9.7 3.7 1.7 4.7 3.4s1 3.9 1 5.9V34" stroke-linecap="round" stroke-linejoin="round"/>
+  <path fill="#ACACAC" d="M37.4 18.5c1.6.4 4.2.9 7 .9 2.9 0 5.5-.3 7-.9 1 .3 1.6.7 1.6 1 0 1-3.9 1.9-8.6 1.9s-8.6-.9-8.6-1.9c.1-.3.6-.7 1.6-1"/>
+  <ellipse cx="44.5" cy="19.2" fill="none" stroke="#424242" stroke-width="1.4344" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" rx="8.5" ry="2.3"/>
+  <circle cx="44.5" cy="32.7" r="2.4" fill="#11DC8F"/>
+  <circle cx="44.5" cy="32.7" r="2.4" fill="none" stroke="#424242" stroke-width="1.4344" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path fill="none" stroke="#424242" stroke-width="1.4344" stroke-miterlimit="10" d="M18.6 35.6v43.3m51.7-43.3v43.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path fill="none" d="M.7.7h87.5v87.5H.7z"/>
+  <circle cx="44.5" cy="44.5" r="43.8" fill="none" stroke="#424242" stroke-width="1.4344" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

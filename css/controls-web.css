@@ -1,0 +1,111 @@
+:root {
+  --control-gap: 10px;
+  --control-size: 44px;
+  --control-top: calc(var(--control-gap) + env(safe-area-inset-top, 0px));
+  --control-right: calc(var(--control-gap) + env(safe-area-inset-right, 0px));
+  --control-bottom: calc(var(--control-gap) + env(safe-area-inset-bottom, 0px));
+  --control-left: calc(var(--control-gap) + env(safe-area-inset-left, 0px));
+  --control-bar-height: calc(var(--control-top) + var(--control-size) + var(--control-gap));
+}
+
+.web-screen .navigation-button {
+  display: grid;
+  place-items: center;
+  top: var(--control-top);
+  right: auto;
+  bottom: auto;
+  left: var(--control-left);
+  width: var(--control-size);
+  height: var(--control-size);
+  margin: 0;
+  padding: 0;
+}
+
+.web-screen .navigation-button svg {
+  margin: 0;
+}
+
+.web-screen .icon-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--control-gap);
+  right: var(--control-right);
+  bottom: var(--control-bottom);
+  height: var(--control-size);
+  margin: 0;
+  padding: 0 15px;
+  line-height: normal;
+}
+
+.icon-button .icon-button-spanner {
+  flex: none;
+  margin: 0;
+}
+
+.header-autohide,
+.settings .settings-header-background {
+  height: var(--control-bar-height);
+}
+
+.header-autohide .hamburger {
+  top: var(--control-top);
+  left: var(--control-left);
+  width: var(--control-size);
+  height: var(--control-size);
+  padding: 0;
+}
+
+.header-autohide .hamburger-inner {
+  top: 14px;
+  left: 14px;
+}
+
+.header-autohide .header-container {
+  height: 100%;
+  padding: var(--control-top) var(--control-right) var(--control-gap) var(--control-left);
+}
+
+.header-container .header-search {
+  width: auto;
+  height: var(--control-size);
+  padding: 0;
+}
+
+.home-view.web-scroll,
+.collection-content.web-scroll,
+.settings-scroll.web-scroll {
+  inset-block-start: var(--control-bar-height);
+}
+
+.settings .settings-header-background {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.settings .settings-container-header {
+  margin-left: calc(var(--control-left) + var(--control-size) + var(--control-gap));
+}
+
+.search.library-view .search-header {
+  padding: var(--control-top) var(--control-right) var(--control-gap)
+    calc(var(--control-left) + var(--control-size) + var(--control-gap));
+}
+
+.search-header .search-form {
+  height: var(--control-size);
+  max-width: none;
+  margin: 0;
+  padding-bottom: 0;
+}
+
+.search-header .search-input-wrapper {
+  min-width: 0;
+}
+
+.search-header .cancel-search {
+  height: var(--control-size);
+}
+
+.search.library-view .search-slides {
+  inset-block-start: var(--control-bar-height);
+}

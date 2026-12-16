@@ -1,0 +1,8 @@
+<svg id="switcher" xmlns="http://www.w3.org/2000/svg" version="1" width="18.3" height="21.2" viewBox="0 0 18.3 21.2">
+  <g fill="none" stroke="#43413F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10">
+    <path d="M1.4 9.1C1.4 6.3 2.8 5 5 5M12.9 8.9L16.8 5l-3.9-4M16.8 5H5"/>
+    <g>
+      <path d="M16.8 12.1c0 2.9-1.4 4.2-3.6 4.2M5.4 12.3l-4 3.9 4 4M1.4 16.2h11.8"/>
+    </g>
+  </g>
+</svg>
