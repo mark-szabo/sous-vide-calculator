@@ -76,6 +76,7 @@ export function renderHome(context) {
       <div class="side-card home-collections"><div class="list">
         ${itemCards(context, collectionsBySlug.get("home-collections").items)}
       </div></div>
+      <footer class="home-credit">An independent sous vide calculator from the no longer supported ChefSteps Joule app.</footer>
     </div>
   </section>`;
 }

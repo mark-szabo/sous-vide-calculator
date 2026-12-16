@@ -14,6 +14,30 @@ body,
   inset: 0;
 }
 
+#app {
+  max-width: 500px;
+  margin-inline: auto;
+  background-color: #edecea;
+}
+
+#app > h1,
+#app > p,
+#app > noscript {
+  display: block;
+  margin: 16px 20px;
+  line-height: 1.4;
+}
+
+@media (min-width: 501px) {
+  body {
+    background-color: #d6d6d6;
+  }
+
+  #app {
+    box-shadow: 0 0 24px #0002;
+  }
+}
+
 .web-screen {
   transform: translateX(0);
   transition: transform 200ms ease;
@@ -97,6 +121,14 @@ body,
   display: block;
 }
 
+.home-view .three-col .list-item {
+  width: 33.3333%;
+}
+
+.collection-content .two-col .list-item {
+  width: 50%;
+}
+
 .overlay-card .collection-label,
 .two-col .collection-label {
   display: none;
@@ -110,6 +142,13 @@ body,
 
 .home-collections {
   padding-bottom: 20px;
+}
+
+.home-credit {
+  padding: 0 20px 24px;
+  color: #656360;
+  font-size: 14px;
+  line-height: 1.4;
 }
 
 .collection-content {
@@ -179,6 +218,10 @@ body,
   width: calc(100% - 10px);
   min-height: 48px;
   height: auto;
+}
+
+.search-results .search-list .list-item {
+  width: 100%;
 }
 
 .search-listing-text > span {

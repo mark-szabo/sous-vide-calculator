@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Sous Vide Calculator",
+  "short_name": "Sous Vide",
+  "description": "An unofficial sous vide cooking calculator based on the discontinued ChefSteps Joule app.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edecea",
+  "theme_color": "#edecea",
+  "icons": [
+    { "src": "images/pwa-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "images/pwa-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
